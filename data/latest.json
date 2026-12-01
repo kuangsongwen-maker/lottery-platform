@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T23:13:57Z",
+  "updated_at": "2026-12-01T07:49:38Z",
   "draws": {
     "ssq": [
       {
@@ -1716,6 +1716,14 @@
       }
     ],
     "dlt": [
+      {
+        "draw_number": "26137",
+        "draw_date": "2026-11-30",
+        "numbers": "[1, 6, 10, 17, 26]",
+        "extra_numbers": "[2, 5]",
+        "prize_pool": "804357890",
+        "sales": "331984813"
+      },
       {
         "draw_number": "26136",
         "draw_date": "2026-11-28",
