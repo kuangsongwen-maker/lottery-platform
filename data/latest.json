@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:15:18Z",
+  "updated_at": "2026-12-23T22:00:41Z",
   "draws": {
     "ssq": [
       {
@@ -1713,17 +1713,17 @@
         "extra_numbers": "[13]",
         "prize_pool": "2572231246",
         "sales": "373432674"
-      },
-      {
-        "draw_number": "25084",
-        "draw_date": "2025-07-24",
-        "numbers": "[6, 8, 10, 14, 24, 33]",
-        "extra_numbers": "[15]",
-        "prize_pool": "2594607446",
-        "sales": "350903250"
       }
     ],
     "dlt": [
+      {
+        "draw_number": "26147",
+        "draw_date": "2026-12-23",
+        "numbers": "[2, 17, 18, 23, 32]",
+        "extra_numbers": "[5, 12]",
+        "prize_pool": "771672435",
+        "sales": "302570933"
+      },
       {
         "draw_number": "26146",
         "draw_date": "2026-12-21",
@@ -3419,14 +3419,6 @@
         "extra_numbers": "[4, 9]",
         "prize_pool": "1595323743",
         "sales": "294227352"
-      },
-      {
-        "draw_number": "25084",
-        "draw_date": "2025-07-26",
-        "numbers": "[9, 11, 13, 18, 29]",
-        "extra_numbers": "[4, 11]",
-        "prize_pool": "1790261424",
-        "sales": "315027700"
       }
     ],
     "hk6": [
